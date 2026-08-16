@@ -1,0 +1,104 @@
+{
+  "model_used": "Random Forest Regressor",
+  "n_training_records": 2000,
+  "n_features": 8,
+  "numerical_cols": [
+    "Year",
+    "Engine Size",
+    "Mileage"
+  ],
+  "categorical_cols": [
+    "Brand",
+    "Fuel Type",
+    "Transmission",
+    "Condition",
+    "Model"
+  ],
+  "feature_cols": [
+    "Brand",
+    "Year",
+    "Engine Size",
+    "Fuel Type",
+    "Transmission",
+    "Mileage",
+    "Condition",
+    "Model"
+  ],
+  "target_col": "Price",
+  "mae": 24468.079398999995,
+  "rmse": 28367.43747868935,
+  "r2": -0.06225063611199144,
+  "categorical_options": {
+    "Brand": [
+      "Audi",
+      "BMW",
+      "Ford",
+      "Honda",
+      "Mercedes",
+      "Tesla",
+      "Toyota"
+    ],
+    "Fuel Type": [
+      "Diesel",
+      "Electric",
+      "Hybrid",
+      "Petrol"
+    ],
+    "Transmission": [
+      "Automatic",
+      "Manual"
+    ],
+    "Condition": [
+      "Like New",
+      "New",
+      "Used"
+    ],
+    "Model": [
+      "3 Series",
+      "5 Series",
+      "A3",
+      "A4",
+      "Accord",
+      "C-Class",
+      "CR-V",
+      "Camry",
+      "Civic",
+      "Corolla",
+      "E-Class",
+      "Explorer",
+      "Fiesta",
+      "Fit",
+      "Focus",
+      "GLA",
+      "GLC",
+      "Model 3",
+      "Model S",
+      "Model X",
+      "Model Y",
+      "Mustang",
+      "Prius",
+      "Q5",
+      "Q7",
+      "RAV4",
+      "X3",
+      "X5"
+    ]
+  },
+  "numerical_ranges": {
+    "Year": {
+      "min": 2000.0,
+      "max": 2023.0,
+      "mean": 2011.6268
+    },
+    "Engine Size": {
+      "min": 1.0,
+      "max": 6.0,
+      "mean": 3.465239999999999
+    },
+    "Mileage": {
+      "min": 15.0,
+      "max": 299967.0,
+      "mean": 149749.8448
+    }
+  }
+}
