@@ -12,9 +12,9 @@ import joblib
 import pandas as pd
 import streamlit as st
 
-DATA_PATH = "C:/Users/grsan/Downloads/car-price/cars.csv"
-MODEL_PATH = "C:/Users/grsan/Downloads/car-price/car_price_model.pkl"
-INFO_PATH = "C:/Users/grsan/Downloads/car-price/model_info.json"
+DATA_PATH = "cars.csv"
+MODEL_PATH = "car_price_model.pkl"
+INFO_PATH = "model_info.json"
 
 st.set_page_config(page_title="Car Price Prediction", page_icon="🚗")
 
