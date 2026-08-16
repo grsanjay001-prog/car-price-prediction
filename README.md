@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Car Price Prediction
 
 A beginner-friendly, end-to-end machine learning application that predicts car prices
@@ -98,3 +99,6 @@ streamlit run app.py
 
 This opens a browser window where you can enter car details and click
 **Predict Car Price** to see the estimated price.
+=======
+# car-price-prediction
+>>>>>>> 7527fb0dececc09f4e7adbc89a8791de6d81af92
